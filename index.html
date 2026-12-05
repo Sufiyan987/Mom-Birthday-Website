@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#24151f">
+  <title>For Ammi — A Little Universe of Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="universe"></canvas>
+  <div class="grain"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="topbar"><a class="signature" href="#" aria-label="For Ammi">a little universe <span>♡</span></a><div class="progress"><i id="progressFill"></i></div><span class="scene-count" id="sceneCount">01 / 05</span></div>
+
+  <main>
+    <section class="scene active" id="scene0">
+      <div class="intro-orbit orbit-one"></div><div class="intro-orbit orbit-two"></div>
+      <div class="intro-content">
+        <div class="pretitle reveal">A SURPRISE, MADE WITH LOVE</div>
+        <div class="halo-heart"><span>♥</span><i></i><b></b></div>
+        <h1 class="reveal delay-1">For the one who<br><em>makes life beautiful.</em></h1>
+        <p class="reveal delay-2">A little journey through all the love<br>that words can never fully explain.</p>
+        <button class="start-btn reveal delay-3" id="beginBtn"><span>Begin the surprise</span><b>✦</b></button>
+        <div class="bottom-whisper">MADE FOR MY FOREVER FAVOURITE PERSON</div>
+      </div>
+      <div class="floating-word word-left">my safe place</div><div class="floating-word word-right">my biggest blessing</div>
+    </section>
+
+    <section class="scene" id="scene1">
+      <div class="scene-inner">
+        <div class="chapter">CHAPTER ONE · THE REASON</div>
+        <div class="sun-wrap"><div class="sun-rays"></div><div class="sun-face">☼</div><span class="sun-orbit">YOU ARE MY SUNSHINE</span></div>
+        <h2>Some hearts make<br>the whole world <em>warmer.</em></h2>
+        <p class="scene-copy">Your kindness, your duas, your patience, your smile. Ammi, you make even the simplest moments feel like a blessing.</p>
+        <div class="word-cloud"><span>your hugs</span><span>your duas</span><span>your smile</span><span>your love</span></div>
+        <button class="next-btn" data-next="2">There's more, Ammi <b>→</b></button>
+      </div>
+      <div class="petal-field" id="petals"></div>
+    </section>
+
+    <section class="scene" id="scene2">
+      <div class="scene-inner memory-inner">
+        <div class="chapter">CHAPTER TWO · LITTLE THINGS, INFINITE LOVE</div>
+        <h2>My favourite memories<br>have <em>you in them.</em></h2>
+        <p class="scene-copy">Tap each little keepsake to reveal what it reminds me of.</p>
+        <div class="keepsakes">
+          <button class="keepsake" data-message="The way you care for everyone, even when you are tired. That is a kind of love I will spend my whole life learning."><span class="keepsake-art">🌷</span><small>01 · YOUR HEART</small><b>Kindness</b><i>tap to open</i></button>
+          <button class="keepsake" data-message="No matter how the day goes, your voice and your hug make everything feel okay again."><span class="keepsake-art">☀️</span><small>02 · YOUR MAGIC</small><b>Comfort</b><i>tap to open</i></button>
+          <button class="keepsake" data-message="Every prayer, every sacrifice, every little thing you do lives in my heart. I notice more than I can say."><span class="keepsake-art">🫶</span><small>03 · YOUR GIFT</small><b>Unending love</b><i>tap to open</i></button>
+        </div>
+        <div class="memory-reveal" id="memoryReveal" aria-live="polite">Choose a keepsake, Ammi ♡</div>
+        <button class="next-btn" data-next="3">Now, make a wish <b>→</b></button>
+      </div>
+    </section>
+
+    <section class="scene" id="scene3">
+      <div class="scene-inner cake-inner">
+        <div class="chapter">CHAPTER THREE · YOUR WISH, YOUR MOMENT</div>
+        <h2>Tonight, all the stars<br>are <em>celebrating you.</em></h2>
+        <p class="scene-copy">Close your eyes, make a wish, and blow gently towards the microphone.</p>
+        <div class="cake-universe">
+          <div class="cake-aura"></div><div class="cake-orbit orbit-a"></div><div class="cake-orbit orbit-b"></div>
+          <div class="cake">
+            <div class="candles"><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span></div>
+            <div class="cake-berry berry-one"></div><div class="cake-berry berry-two"></div>
+            <div class="cake-top"><span>♡</span><span>✿</span><span>♡</span></div>
+            <div class="cake-upper"><i></i><i></i><i></i></div><div class="cake-lower"><b>LOVE YOU AMMI</b></div>
+            <div class="cake-plate"></div>
+          </div>
+          <div class="cake-spark spark-one">✦</div><div class="cake-spark spark-two">✧</div><div class="cake-spark spark-three">✦</div>
+        </div>
+        <div class="candle-controls">
+          <button class="mic-btn" id="micBtn"><span>🎙</span> Enable microphone</button>
+          <button class="manual-btn" id="blowBtn">Tap to blow candles</button>
+        </div>
+        <p class="mic-status" id="micStatus">Allow microphone access, then blow towards your computer.</p>
+        <p class="wish-message" id="wishMessage"></p>
+        <button class="next-btn after-wish" id="afterWish" data-next="4">One last thing for you <b>→</b></button>
+      </div>
+      <div class="confetti-layer" id="confetti"></div>
+    </section>
+
+    <section class="scene" id="scene4">
+      <div class="letter-scene">
+        <div class="chapter">THE LAST CHAPTER · FROM MY HEART</div>
+        <div class="envelope-wrap" id="envelopeWrap">
+          <div class="envelope-shadow"></div>
+          <div class="envelope">
+            <div class="envelope-back"></div><div class="letter-preview"><span>TO MY DEAREST AMMI</span><b>A little letter<br>for you ♡</b></div>
+            <div class="envelope-front"></div><div class="envelope-flap"></div><div class="wax-seal">♡</div>
+          </div>
+        </div>
+        <h2 class="letter-heading">A thousand feelings,<br><em>one little letter.</em></h2>
+        <p class="scene-copy">I saved the most important words for you.</p>
+        <button class="start-btn letter-open-btn" id="openLetter"><span>Open your letter</span><b>✉</b></button>
+        <article class="letter-paper" id="letterPaper">
+          <div class="paper-flower">✿</div>
+          <div class="paper-label">TO MY DEAREST AMMI</div>
+          <h3>My sweetest Ammi,</h3>
+          <p>Words will never be enough to explain how much you mean to me. Thank you for every sacrifice, every prayer, every hug, and every time you stood beside me even when things were difficult.</p>
+          <p>You are my biggest blessing, my comfort, my strength, and one of the most beautiful gifts in my life. I may not say it every day, but I notice everything you do, and I am grateful for you more than you know.</p>
+          <p>May your days be filled with peace, good health, laughter, and all the happiness your heart can hold. I hope I can make you proud and give you even a little of the love you have always given me.</p>
+          <p class="letter-last">I love you more than all the stars in the sky. ♡</p>
+          <div class="letter-sign">Forever yours,<br><strong>Your loving child</strong></div>
+        </article>
+        <div class="final-message" id="finalMessage">Happy Birthday, Ammi <span>♡</span></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast">♡</div>
+  <script src="script.js"></script>
+</body>
+</html>
